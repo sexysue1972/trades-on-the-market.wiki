@@ -1,0 +1,22 @@
+# git remote add origin https://github.com/sexysue1972/trades-on-the-market.git
+git branch -M main
+git push -u origin mainhttps://github.com/sexysue1972/trades-on-the-market.githttps://github.com/sexysue1972/trades-on-the-market.wiki.git
+![-5810106637497776004_121](https://user-images.githubusercontent.com/93988997/155582931-c3cf03a0-7f5e-4bfa-89e1-b6b73a5d409b.jpg)
+![-5810106637497776003_121](https://user-images.githubusercontent.com/93988997/155582935-23921e07-48d3-4183-8f35-9811a1922eb4.jpg)
+![-5810106637497776002_121](https://user-images.githubusercontent.com/93988997/155582936-0767f01b-e392-4c5a-86ce-aa2936131d37.jpg)
+![-5798586912439646349_121](https://user-images.githubusercontent.com/93988997/155582938-0460c0d9-e6d3-408e-89da-cd1060f75f90.jpg)
+![-5810106637497776007_121](https://user-images.githubusercontent.com/93988997/155582941-a3b8acde-efd3-4e34-9575-40726aaa9ccf.jpg)
+![-5810106637497776009_121](https://user-images.githubusercontent.com/93988997/155582945-2e34d6e9-51ac-4be0-8e84-f13c77705461.jpg)
+![-5810106637497776005_121](https://user-images.githubusercontent.com/93988997/155582947-13455e8d-f5eb-4c61-b2ab-ec1777c188ee.jpg)
+![-5810106637497776008_121](https://user-images.githubusercontent.com/93988997/155582952-3b4fd019-9a4a-4347-8969-c3640f37abb3.jpg)
+![-5810106637497776010_121](https://user-images.githubusercontent.com/93988997/155582956-f77d3db5-26a2-4b06-ab7c-59ad1009a3b2.jpg)
+![-5810106637497776004_121](https://user-images.githubusercontent.com/93988997/155583428-70e872c6-d0df-403f-a976-1ed65b1799de.jpg)
+![-5810106637497776003_121](https://user-images.githubusercontent.com/93988997/155583434-6e6de62c-7454-4e71-ab65-dfbdb5950e0c.jpg)
+![-5807588081560303488_121](https://user-images.githubusercontent.com/93988997/155583440-43b1c25b-5682-485f-a9bc-f273c18c5ba6.jpg)
+![-5810106637497776002_121](https://user-images.githubusercontent.com/93988997/155583444-7de100f0-bb57-4636-9231-f4dfbc1f2d35.jpg)
+![-5798586912439646349_121](https://user-images.githubusercontent.com/93988997/155583447-6512b6bc-6b27-4fa2-97b2-dfadd63fc90e.jpg)
+![-5810106637497776007_121](https://user-images.githubusercontent.com/93988997/155583449-d4dd0266-f233-4567-ba23-b98ac046e782.jpg)
+![-5807549955135618086_120](https://user-images.githubusercontent.com/93988997/155583451-82410bc9-6999-4a1b-a301-a9ab3d731288.jpg)
+![-5810106637497776009_121](https://user-images.githubusercontent.com/93988997/155583452-9108ca10-149d-4106-867e-478202418bde.jpg)
+![-5807549955135618088_121](https://user-images.githubusercontent.com/93988997/155583453-13cff643-57af-4415-b2e5-2a6c39ecd1cc.jpg)
+![-5810106637497776007_121](https://user-images.githubusercontent.com/93988997/155583476-7bf4bf5b-4ba8-4a55-a5c7-25855f1d9d35.jpg)
